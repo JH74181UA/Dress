@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegant Dress Boutique - Evening Collection</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <style>
+    /* ===== General Styles ===== */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff;
+      color: #333;
+    }
+
+    /* ===== Header ===== */
+    header {
+      background: linear-gradient(to right, #660033, #cc3366);
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    header p {
+      font-style: italic;
+      margin: 5px 0 0;
+    }
+
+    /* ===== Navigation ===== */
+    nav {
+      background-color: #000;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 30px;
+      display: inline-block;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      background-color: #660033;
+    }
+
+    /* ===== Layout ===== */
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    aside {
+      flex: 1;
+      min-width: 220px;
+      margin-right: 30px;
+    }
+
+    aside h3 {
+      color: #660033;
+      border-bottom: 2px solid #cc3366;
+      padding-bottom: 5px;
+      font-size: 1.1em;
+    }
+
+    aside ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    aside ul li {
+      margin-bottom: 8px;
+    }
+
+    aside a {
+      text-decoration: none;
+      color: #0000cc;
+    }
+
+    aside a:hover {
+      color: #cc0000;
+      text-decoration: underline;
+    }
+
+    /* ===== Content ===== */
+    .content {
+      flex: 3;
+      min-width: 300px;
+    }
+
+    .content h2 {
+      color: #660033;
+      font-size: 1.8em;
+    }
+
+    /* ===== Carousel ===== */
+    .carousel {
+      position: relative;
+      max-width: 600px;
+      margin-bottom: 15px;
+      overflow: hidden;
+    }
+
+    .carousel img {
+      width: 100%;
+      display: none;
+      border-radius: 5px;
+    }
+
+    .carousel img.active {
+      display: block;
+    }
+
+    .carousel-buttons {
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    .carousel-buttons span {
+      cursor: pointer;
+      display: inline-block;
+      /* height: 10px; */
+      width: 10px;
+      background-color: #ccc;
+      border-radius: 50%;
+      margin: 3px;
+    }
+
+    .carousel-buttons span.active {
+      background-color: #660033;
+    }
+
+    .content p {
+      text-align: justify;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: linear-gradient(to right, #cc3366, #660033);
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      font-size: 0.9em;
+      margin-top: 20px;
+    }
+  </style>
+
+
+</head>
+
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>Elegant Dress Boutique</h1>
+    <p>A world of fashion and elegance</p>
+  </header>
+
+  <!-- ===== Navigation ===== -->
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Get Brochure</a></li>
+      <li><a href="#">Special Offers</a></li>
+      <li><a href="#">Join Email List</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== Main Section ===== -->
+  <main>
+    <!-- Sidebar -->
+    <aside>
+      <h3>Additional Resources</h3>
+      <ul>
+        <li><a href="audio/evening_collection.mp3">🎧 Audio tour</a></li>
+        <li><a href="pdf/evening_catalog.pdf" target="_blank">📄 Display brochure (PDF)</a></li>
+      </ul>
+
+      <h3>Other Collections</h3>
+      <ul>
+        <li><a href="#">Cocktail Dresses</a></li>
+        <li><a href="#">Bridal Wear</a></li>
+        <li><a href="#">Summer Styles</a></li>
+        <li><a href="#">Office Fashion</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <section class="content">
+      <h2>The Evening Collection</h2>
+
+      <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Evening Elegance.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="PR30136-ruby-gold-1.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Casual Chic.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+   
+
+      <p>
+        The <strong>Evening Collection</strong> represents timeless sophistication, where elegance meets modern design. Each gown is carefully crafted using premium fabrics and intricate detailing.
+      </p>
+      <p>
+        Designed for memorable nights and grand occasions, these dresses highlight the essence of feminine grace and confidence. From sleek silhouettes to flowing gowns, every piece radiates charm.
+      </p>
+      <p>
+        Discover your perfect style among our signature evening dresses — an experience that celebrates beauty, confidence, and elegance.
+      </p>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    &copy; 2025 Elegant Dress Boutique | Designed with ❤ by You
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+
+</body>
+</html>
